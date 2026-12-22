@@ -74,7 +74,7 @@ linting = [
     {include-group = "tests"},
 ]
 type_check = [
-    "mypy==2.4.1",
+    "mypy==2.5.0",
     "types-grpcio",  # zeitreiher_models.grpc
     "types-protobuf",
     {include-group = "tests"},
